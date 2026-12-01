@@ -1,0 +1,15 @@
+ID,Use case(s),Figma evidence,Manual test(s),Status
+FR-01,"UC-01, UC-08","01 search → 02 Results (count, features, status)",T02,Pass
+FR-02,UC-06,01c Search – Invalid time → 08 Invalid time (closing-time rule only),T05,Pass (partial)
+FR-03,UC-02,Best match on 02 Results,T04,Pass
+FR-04,"UC-07, UC-01, UC-03",Only step-free seats are shown in 03 Step-free results (from 01b Search – Step-free),T03,Pass
+FR-05,UC-03,04 Confirm → 05 My reservations,"T06, T07",Pass
+FR-06,"UC-03, UC-06, UC-08",04b Confirm – Conflict → 09 Conflict → 02b (seat already booked only),T10,Pass (partial)
+FR-07,UC-04,05 My reservations; empty state on 05b and 07,"T06, T08, T11",Pass
+FR-08,UC-05,06 Cancel confirm → 07 Cancelled,"T07, T08",Pass
+NFR-01,UC-01,Flow 1 starts at 01 search,T01,Pass
+NFR-02,"UC-03, UC-05","Labelled buttons on 04, 06, M3 and M5","T07, T09",Pass
+NFR-03,"UC-01, UC-03, UC-05",M1 Search to M7 My reservations – empty at 360 px,T09,Pass
+NFR-04,"UC-01, UC-03, UC-05",Utilizing the header links and Go Back/Restart buttons,"T07, T11, T12",Pass
+NFR-05,"UC-03, UC-05, UC-06, UC-08","Messages on 05, 07, 08 and 09","T05, T06, T08, T10",Pass
+NFR-06,"UC-01, UC-02, UC-08","Both the search and results screens show the ""Fictional demo data"" label","T01, T02",Pass
