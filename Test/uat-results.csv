@@ -1,0 +1,16 @@
+Participant,Task,Completed,Time (s),Ease (1-5),Comment / what the app said
+P1,UAT-01,Y,11,5,"Quiet and power options were already clear, and C-02 showed up right as Best match so booking was quick."
+P1,UAT-02,Y,9,5,Ticking the step-free option was straightforward and easy to spot.
+P1,UAT-03,Y,10,5,Opened My reservations and cancelled the booking without any trouble.
+P1,UAT-04,Y,9,5,It mentioned the 19:30–20:30 time slot is outside available/open hours and prompted me to pick another time.
+P1,UAT-05,Y,12,5,"Worked smoothly on mobile as well, easy to tap through and reserve a seat."
+P2,UAT-01,Y,10,5,Easy to find a quiet seat with a power outlet. The booking process was straightforward.
+P2,UAT-02,Y,8,5,The step-free seating option was easy to find and understand.
+P2,UAT-03,Y,15,5,Cancelling the reservation was simple and quick.
+P2,UAT-04,Y,13,5,The selected time slot is unavailable. Please choose another time.
+P2,UAT-05,Y,11,5,The mobile interface was easy to navigate and booking a seat was straightforward.
+P3,UAT-01,Y,14,5,"Super easy to find the quiet seat & outlet filters, booked right away."
+P3,UAT-02,Y,10,5,"Very simple, just tapped the step-free option and picked a seat."
+P3,UAT-03,Y,8,5,"Not hard at all, cancel button was right there on my booking."
+P3,UAT-04,Y,9,5,It said the space is closed after 8pm and told me to pick an earlier time.
+P3,UAT-05,Y,12,5,"Smooth on phone too, easy to tap around and overall not complicated to use."
